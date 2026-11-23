@@ -1,0 +1,87 @@
+{
+  "ESOP3_algorithm": "exact shortest path over 256 XOR signatures and 27 cubes",
+  "TT198": {
+    "MAE": 0.5,
+    "T_count": 84,
+    "T_depth": 35,
+    "aggregate_absolute_bias": 0.10522612499999998,
+    "bias_high": -0.00439453125,
+    "bias_low": 0.01318359375,
+    "bias_mixed": 0.08764799999999998,
+    "bias_uniform": 0.0,
+    "cubes": [
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    "exact_outputs": 32,
+    "logical_cx": 87,
+    "logical_depth": 125,
+    "pareto": true,
+    "proxy": 7.02,
+    "truth_bits_address_0_to_7": "01100011",
+    "tt": 198,
+    "uniform_bias": 0.0
+  },
+  "TT198_expression": "Q1 XOR (A0 AND NOT Q2)",
+  "TT198_on_new_front": true,
+  "distribution_provenance": "New explicit sensitivity-study choices, not recovered original manuscript distributions. Entries are P(A_j=1), j=0..5.",
+  "feature_order_MSB_first": [
+    "Q2",
+    "Q1",
+    "A0"
+  ],
+  "index": "4*Q2 + 2*Q1 + A0; bit i of integer TT is output at address i",
+  "max_accuracy_candidate_count": 16,
+  "maximum_exact_outputs": 36,
+  "new_selection": 201,
+  "original_distributions_known": false,
+  "original_selection_reproduced": false,
+  "pareto_minimization_objectives": [
+    "MAE",
+    "aggregate_absolute_bias",
+    "proxy"
+  ],
+  "proxy": "sum Qiskit level-0 MCX CNOT counts + 0.01 per explicit X",
+  "stated_new_distributions": {
+    "high": [
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75
+    ],
+    "low": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "mixed": [
+      0.2,
+      0.8,
+      0.3,
+      0.7,
+      0.4,
+      0.6
+    ],
+    "uniform": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  }
+}

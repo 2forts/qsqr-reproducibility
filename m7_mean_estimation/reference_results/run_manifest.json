@@ -1,0 +1,79 @@
+{
+  "completed_utc": "2026-11-17T18:17:15.645336+00:00",
+  "elapsed_seconds": 6.80214,
+  "fingerprint": "7dae242232b07bfc64d86488ed99dded5f8ab7134f33259bee74d66b4748dd6c",
+  "hardware_noise": false,
+  "package_source_sha256": {
+    "experiment.py": "43ea8d7bed33e2b657362aa443f5930cff98b28d85d12ea35e68a22fcc39f4e5",
+    "protocol.json": "e96fca5adc9aef4282ad5342225128f057cdda460a8d7e9c32771777034b8199",
+    "run_m7_mean.py": "b0bfcc2fd60667c0a62d90eb082e303ca0e4000c8dc481aab5f67ba8c31c44b2"
+  },
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.4",
+    "qiskit": "2.5.2",
+    "sympy": "1.14.0"
+  },
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "project_source_sha256": {
+    "boolean.py": "ed5405b48abf19cd9176fa8a961e026480fc4dd66b1668f42180253cbe7b673c",
+    "circuits.py": "8dc5b49efd81a08ca96d84edfc1f30437369c1d70f0557f345cedc575d2b4bb0"
+  },
+  "protocol": {
+    "amplification_iterations": [
+      0,
+      1,
+      2
+    ],
+    "arithmetic_calls_per_preparation": 2,
+    "arithmetic_reference_mean": "77/16",
+    "compilation_basis": [
+      "rz",
+      "sx",
+      "x",
+      "cx"
+    ],
+    "compilation_flow": "Compile the arithmetic and flag modules separately at level 0; compose the arithmetic, flag module and inverse arithmetic; unroll the full preparation at level 0 with no coupling map.",
+    "data_bits": 6,
+    "direct_mean_estimator": "mu_hat = 8*K/N for K terminal flag successes in N independent ideal preparations. Binomial expectations and RMSE are computed analytically, separately from arithmetic bias.",
+    "domain": [
+      0,
+      63
+    ],
+    "encoding": "P(flag=1) = E[g(A)]/8 when the initial flag is zero",
+    "flag_rule": "Read root bit 2 if selector bit 2 is one; otherwise read root bit 1 if selector bit 1 is one; otherwise read root bit 0 if selector bit 0 is one; otherwise leave the flag unchanged.",
+    "grover_convention": "Q = -P S0 P_inverse Sflag; the global minus sign is retained",
+    "hardware_noise": false,
+    "independent_readout_shots": [
+      64,
+      256,
+      1024,
+      4096
+    ],
+    "input_distribution": "Uniform; six input Hadamards",
+    "models": [
+      "tt198",
+      "exact_fprm_6",
+      "sajad_approx_8_parallel_7t"
+    ],
+    "normalization": 8,
+    "operand_width_sweep": false,
+    "optimization_level": 0,
+    "output_tolerance": 1e-10,
+    "preparation": "H on six data and three selector qubits, compute arithmetic, toggle flag, inverse arithmetic",
+    "prior_configuration": "Our unitary parallel n=8 functional reimplementation, with its two highest input bits initialized to zero. TT198 remains the original six-bit circuit.",
+    "provenance": "Published-architecture numbers refer to our documented functional reimplementation, not the authors' original gate-level file.",
+    "qubits_initially_zero": false,
+    "rationale": "Assess the already established zero uniform signed bias of TT198 in a coherent downstream computation.",
+    "resource_scope": "The complete mean-encoding state-preparation block P, including both arithmetic calls, selector/input Hadamards and the flag operation. Counts are not totals for a complete finite-precision amplitude-estimation algorithm.",
+    "selector_bits": 3,
+    "selector_distribution": "Uniform; three selector Hadamards",
+    "task": "Coherent encoding of the mean integer square root of a uniform six-bit input",
+    "transpiler_seed": 42,
+    "validation": "Exhaustive 1024-state phase-free source isometry for every model; exact simulation on its 10 active logical wires; independent full 14-qubit native statevector checks for TT198 and FPRM, including complex superpositions.",
+    "version": "1.0"
+  },
+  "python": "3.12.14",
+  "started_utc": "2026-11-17T18:17:08.855165+00:00",
+  "status": "COMPLETE"
+}

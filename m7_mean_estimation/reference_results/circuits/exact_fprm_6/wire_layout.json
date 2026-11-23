@@ -1,0 +1,45 @@
+{
+  "clean_work_wires": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "core_inputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "fixed_zero_high_input_wires": [],
+  "flag_wire": 13,
+  "grover_reflection_domain": "the ten active wires in the certified clean subspace",
+  "model": "exact_fprm_6",
+  "resource_counts_apply_to": "preparation_native only",
+  "root_output_wires": [
+    6,
+    7,
+    8
+  ],
+  "selector_wires_little_endian": [
+    10,
+    11,
+    12
+  ],
+  "source_metadata": {
+    "kind": "automatic_exact_boolean",
+    "remainder": false,
+    "synthesis": "fprm",
+    "unitary": true
+  },
+  "uniform_data_wires": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "input_subspace_dimension": 64,
+  "quantum_wires": 10,
+  "measurement_branches": 16,
+  "verification": "Every restricted Kraus operator is an input-independent scalar times the TT198 isometry.",
+  "covers_arbitrary_input_superpositions": true,
+  "branches": [
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "probability_for_any_input": 0.062499999999999625,
+      "max_operator_residual": 1.159972039952914e-16
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "probability_for_any_input": 0.06249999999999961,
+      "max_operator_residual": 9.810188741057607e-17
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "probability_for_any_input": 0.06249999999999961,
+      "max_operator_residual": 9.810188741057607e-17
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 1.641351320947041e-16
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 1.3808414233252427e-16
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 1.0101779051752683e-16
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 8.975445411018217e-17
+    },
+    {
+      "outcomes": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "probability_for_any_input": 0.06249999999999957,
+      "max_operator_residual": 1.5010178428360286e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "probability_for_any_input": 0.06249999999999961,
+      "max_operator_residual": 1.0754079610104726e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 1.0521628715105373e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 8.657138624398607e-17
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "probability_for_any_input": 0.06249999999999957,
+      "max_operator_residual": 1.4766168328585605e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      "probability_for_any_input": 0.062499999999999584,
+      "max_operator_residual": 1.8194317082480757e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "probability_for_any_input": 0.06249999999999957,
+      "max_operator_residual": 1.1136190649445054e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "probability_for_any_input": 0.06249999999999957,
+      "max_operator_residual": 1.1136190649445054e-16
+    },
+    {
+      "outcomes": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "probability_for_any_input": 0.06249999999999954,
+      "max_operator_residual": 9.58038426444344e-17
+    }
+  ]
+}

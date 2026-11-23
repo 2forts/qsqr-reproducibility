@@ -1,0 +1,272 @@
+[
+  {
+    "operation": "and4",
+    "wires": [
+      4,
+      5,
+      8
+    ],
+    "image_x": 118
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      5,
+      8
+    ],
+    "image_x": 178
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      4,
+      8
+    ],
+    "image_x": 210
+  },
+  {
+    "operation": "and4",
+    "wires": [
+      2,
+      3,
+      9
+    ],
+    "image_x": 302
+  },
+  {
+    "operation": "x",
+    "wires": [
+      4
+    ],
+    "image_x": 363
+  },
+  {
+    "operation": "x",
+    "wires": [
+      5
+    ],
+    "image_x": 363
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      3,
+      9
+    ],
+    "image_x": 395
+  },
+  {
+    "operation": "and4",
+    "wires": [
+      4,
+      5,
+      6
+    ],
+    "image_x": 455
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      2,
+      9
+    ],
+    "image_x": 516
+  },
+  {
+    "operation": "and4",
+    "wires": [
+      6,
+      9,
+      7
+    ],
+    "image_x": 576
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      2,
+      9
+    ],
+    "image_x": 636
+  },
+  {
+    "operation": "erase",
+    "wires": [
+      4,
+      5,
+      6
+    ],
+    "image_x": 713
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      3,
+      9
+    ],
+    "image_x": 790
+  },
+  {
+    "operation": "x",
+    "wires": [
+      4
+    ],
+    "image_x": 823
+  },
+  {
+    "operation": "x",
+    "wires": [
+      5
+    ],
+    "image_x": 823
+  },
+  {
+    "operation": "erase",
+    "wires": [
+      2,
+      3,
+      9
+    ],
+    "image_x": 900
+  },
+  {
+    "operation": "and4",
+    "wires": [
+      3,
+      4,
+      9
+    ],
+    "image_x": 1006
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      4,
+      9
+    ],
+    "image_x": 1066
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      3,
+      9
+    ],
+    "image_x": 1098
+  },
+  {
+    "operation": "and4",
+    "wires": [
+      2,
+      9,
+      6
+    ],
+    "image_x": 1158
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      9,
+      6
+    ],
+    "image_x": 1219
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      2,
+      6
+    ],
+    "image_x": 1251
+  },
+  {
+    "operation": "ccx",
+    "wires": [
+      5,
+      6,
+      7
+    ],
+    "image_x": 1283
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      2,
+      6
+    ],
+    "image_x": 1315
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      9,
+      6
+    ],
+    "image_x": 1347
+  },
+  {
+    "operation": "erase",
+    "wires": [
+      2,
+      9,
+      6
+    ],
+    "image_x": 1424
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      3,
+      9
+    ],
+    "image_x": 1502
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      4,
+      9
+    ],
+    "image_x": 1534
+  },
+  {
+    "operation": "erase",
+    "wires": [
+      3,
+      4,
+      9
+    ],
+    "image_x": 1611
+  },
+  {
+    "operation": "cx",
+    "wires": [
+      7,
+      6
+    ],
+    "image_x": 1719
+  },
+  {
+    "operation": "x",
+    "wires": [
+      8
+    ],
+    "image_x": 1719
+  },
+  {
+    "operation": "ccx",
+    "wires": [
+      0,
+      8,
+      6
+    ],
+    "image_x": 1751
+  },
+  {
+    "operation": "x",
+    "wires": [
+      8
+    ],
+    "image_x": 1783
+  }
+]

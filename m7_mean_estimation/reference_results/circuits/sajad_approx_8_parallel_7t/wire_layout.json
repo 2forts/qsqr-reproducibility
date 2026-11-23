@@ -1,0 +1,80 @@
+{
+  "clean_work_wires": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "core_inputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fixed_zero_high_input_wires": [
+    6,
+    7
+  ],
+  "flag_wire": 24,
+  "grover_reflection_domain": "the ten active wires in the certified clean subspace",
+  "model": "sajad_approx_8_parallel_7t",
+  "resource_counts_apply_to": "preparation_native only",
+  "root_output_wires": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "selector_wires_little_endian": [
+    21,
+    22,
+    23
+  ],
+  "source_metadata": {
+    "allocation": "parallel",
+    "and_convention": "7t",
+    "arithmetic": "ancilla-free controlled increments",
+    "first_cas": "temporary-AND ripple",
+    "gate_level_reproduction": false,
+    "kind": "published_architecture_reimplementation",
+    "mcx_clean_ancilla": 15,
+    "remainder": true,
+    "remainder_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "semantic_reference": null,
+    "source": "10.1109/ACCESS.2024.3455997, Fig.4--6",
+    "unitary": true,
+    "unused_carry_out_retained": false
+  },
+  "uniform_data_wires": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

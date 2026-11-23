@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-of-root/
+*.egg-info/
+results/*
+!results/repro-check/
+!results/completed-check/
+*.qpy
+*.log
+
+# Published circuit artifacts
+!m7_mean_estimation/reference_results/circuits/**/*.qpy
+!tt198_38t/reference_results/*.qpy

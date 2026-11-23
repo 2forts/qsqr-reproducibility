@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsqr-reproducibility"
+version = "0.1.0"
+description = "Auditable experiments for six-bit approximate quantum integer square root"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "qiskit==2.5.2", "qiskit-aer==0.18.2", "qiskit-ibm-runtime==0.51.0",
+  "numpy==2.5.4", "scipy==1.18.1", "sympy==1.14.0", "matplotlib==3.10.8"
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+qsqr = "qsqr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

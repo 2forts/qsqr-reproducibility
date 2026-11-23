@@ -1,0 +1,22 @@
+{
+  "name": "paper-noise",
+  "description": "Calibrated-noise study of the four circuits used in the manuscript.",
+  "routing_designs": [],
+  "topologies": [],
+  "routing_levels": [],
+  "routing_seeds": [],
+  "route_pareto_candidates": false,
+  "noise_designs": [
+    "tt198",
+    "boolean_exact_q0",
+    "exact_fprm_6",
+    "sajad_approx_6_parallel_7t"
+  ],
+  "noise_inputs": "all",
+  "noise_shots": 4096,
+  "noise_seeds": [
+    42,
+    2026
+  ],
+  "noise_backend": "brisbane"
+}

@@ -1,0 +1,60 @@
+{
+  "routing_cases": 40800,
+  "routing_cases_expected": 40800,
+  "summary_groups": 408,
+  "routing_statistic_checks": 8160,
+  "noise_cases": 448,
+  "published_noise_subset_complete": true,
+  "configured_noise_jobs": 1152,
+  "unexecuted_optional_noise_jobs": 704,
+  "noise_coverage": {
+    "boolean_exact_q0": {
+      "cases": 128,
+      "inputs": 64,
+      "shots_per_case": 4096
+    },
+    "exact_fprm_6": {
+      "cases": 128,
+      "inputs": 64,
+      "shots_per_case": 4096
+    },
+    "sajad_approx_6_parallel_7t": {
+      "cases": 64,
+      "inputs": 32,
+      "shots_per_case": 4096
+    },
+    "tt198": {
+      "cases": 128,
+      "inputs": 64,
+      "shots_per_case": 4096
+    }
+  },
+  "issues": [],
+  "main_source_fingerprint": "3d0e84bb00f0ef9223eff5db12952216f853eba144076444057d6661ada48143",
+  "core_tests": {
+    "passed": 52,
+    "warnings": 1,
+    "python": "3.12.14",
+    "dependency_environment": "Versions pinned in uv.lock"
+  },
+  "application_tests": {
+    "passed": 5
+  },
+  "application_rerun": {
+    "all_checks_passed": true,
+    "inputs_per_model": 64,
+    "initialized_basis_checks": 3072
+  },
+  "measurement_assisted_check": {
+    "all_basis_inputs": 64,
+    "measurement_branches": 16,
+    "logical_T_count": 38,
+    "logical_CNOT_worst_branch": 49,
+    "dependency_T_depth": 23,
+    "new_routing_seeds_checked": 1,
+    "reference_routing_seeds_per_model": 100
+  },
+  "routing_csv_uncompressed_sha256": "1d87fd2d4d1ebae3bdcadf2348c82c0e7f2687ca467e58b40588e46d09a51294",
+  "routing_csv_uncompressed_bytes": 326117236,
+  "routing_csv_compressed_bytes": 8715056
+}

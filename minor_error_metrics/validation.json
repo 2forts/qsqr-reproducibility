@@ -1,0 +1,11 @@
+{
+  "inputs": 64,
+  "MED": 0.5,
+  "NMED_MAX_7": 0.07142857142857142,
+  "mean_relative_error_positive_inputs": 0.13015873015873014,
+  "max_relative_error_positive_inputs": 1.0,
+  "relative_error_excluded_inputs": [
+    0
+  ],
+  "source_csv_sha256": "d474c1e3563850eb342bae07faa1f80fff57fc6ed4cb72f03c1673dc4f506cae"
+}

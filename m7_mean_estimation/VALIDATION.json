@@ -1,0 +1,28 @@
+{
+  "active_basis_states_verified": 3072,
+  "common_data_bits": 6,
+  "core_files_unchanged": 41,
+  "full_experiment_status": "COMPLETE",
+  "full_run_seconds": 6.80214,
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.4",
+    "qiskit": "2.5.2",
+    "sympy": "1.14.0"
+  },
+  "qpy_round_trips": 15,
+  "resource_count_scope": "complete mean-encoding preparation, not a complete amplitude-estimation algorithm",
+  "resource_counts_CNOT": [
+    220,
+    288,
+    468
+  ],
+  "source_fingerprint": "7dae242232b07bfc64d86488ed99dded5f8ab7134f33259bee74d66b4748dd6c",
+  "status": "PASS",
+  "tests_passed": 5,
+  "uniform_radicands": 64,
+  "verified_physical_grover_iterates": [
+    "tt198",
+    "exact_fprm_6"
+  ]
+}

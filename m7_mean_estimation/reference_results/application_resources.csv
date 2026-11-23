@@ -1,0 +1,4 @@
+model,label,common_data_bits,core_nominal_input_bits,fixed_zero_input_bits,core_qubits,preparation_qubits,arithmetic_calls_per_preparation,arithmetic_native_CNOT,flag_native_CNOT,preparation_native_CNOT,preparation_native_depth,optimization_level,basis,routing_included,resource_scope
+tt198,TT198,6,6,0,10,14,2,87,46,220,405,0,"{rz,sx,x,cx}",False,Mean-encoding state-preparation block only
+exact_fprm_6,Exact FPRM,6,6,0,10,14,2,121,46,288,713,0,"{rz,sx,x,cx}",False,Mean-encoding state-preparation block only
+sajad_approx_8_parallel_7t,Sajadimanesh reimplementation (n=8),6,8,2,21,25,2,211,46,468,600,0,"{rz,sx,x,cx}",False,Mean-encoding state-preparation block only

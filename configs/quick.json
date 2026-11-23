@@ -1,0 +1,89 @@
+{
+  "name": "quick",
+  "description": "Executable smoke study, NOT a substitute for full statistical experiments.",
+  "design_distributions": {
+    "uniform": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "low": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "high": [
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75
+    ],
+    "mixed": [
+      0.2,
+      0.8,
+      0.3,
+      0.7,
+      0.4,
+      0.6
+    ]
+  },
+  "distribution_provenance": "New explicit sensitivity-study choices, not recovered original manuscript distributions. Entries are P(A_j=1), j=0..5.",
+  "pareto_objectives": [
+    "MAE",
+    "aggregate_absolute_bias",
+    "proxy"
+  ],
+  "routing_seeds": [
+    42
+  ],
+  "routing_levels": [
+    1
+  ],
+  "topologies": [
+    "brisbane",
+    "line",
+    "grid"
+  ],
+  "routing_designs": [
+    "tt198",
+    "boolean_exact_q0",
+    "exact_fprm_6",
+    "sajad_approx_6_parallel_7t",
+    "mux9_tt198",
+    "mux9_exact_q0",
+    "mux9_tt198_4t-unitary",
+    "mux9_tt063"
+  ],
+  "noise_designs": [
+    "tt198",
+    "boolean_exact_q0",
+    "sajad_approx_6_parallel_7t",
+    "mux9_tt198",
+    "mux9_tt198_4t-unitary",
+    "mux9_tt198_4t-dynamic"
+  ],
+  "noise_inputs": [
+    0,
+    5,
+    63
+  ],
+  "noise_shots": 16,
+  "noise_seeds": [
+    42
+  ],
+  "noise_backend": "brisbane",
+  "scaling_widths": [
+    4,
+    6,
+    8
+  ],
+  "compile_all_candidates": true
+}

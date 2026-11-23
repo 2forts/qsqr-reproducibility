@@ -1,0 +1,17 @@
+\begingroup
+\color{blue}
+The application uses a coherent preparation block for estimating the mean integer root under a uniform six-bit input. Three independent selector qubits choose root bits with probabilities $4/8$, $2/8$, and $1/8$, leaving the remaining probability $1/8$ unmarked. After compute--flag--uncompute, the flag satisfies
+\[
+\Pr(F=1)=\frac{\mathbb E[g(A)]}{8},
+\qquad A\sim\mathrm{Uniform}\{0,\ldots,63\}.
+\]
+The arithmetic reference has mean $77/16=4.8125$. The input register is restored and all arithmetic workspace is returned to zero. The complete source isometry is checked on all 1024 combinations of data, selector, and flag basis inputs, and coherent amplification is verified for zero, one, and two iterations. The reported CNOT counts and depths describe the preparation block, rather than a complete finite-precision amplitude-estimation algorithm. The input distribution is part of the application specification; no extension of TT198 to another operand width is used.
+
+For $N$ independent ideal flag readouts, $K\sim\mathrm{Binomial}(N,p_g)$ with $p_g=\mathbb E[g(A)]/8$, and $\widehat\mu=8K/N$. Its mean-squared error relative to the exact arithmetic target $\mu$ is
+\[
+\mathbb E[(\widehat\mu-\mu)^2]
+=(\mathbb E[g(A)]-\mu)^2+\frac{64p_g(1-p_g)}{N}.
+\]
+These sampling predictions separate arithmetic bias from finite-readout uncertainty and do not model hardware noise.
+\par
+\endgroup

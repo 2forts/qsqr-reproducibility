@@ -1,0 +1,4 @@
+design,evaluation_domain,inputs,MAE,MED,NMED,normalization_MAX,MED_fraction,NMED_fraction,exact_outputs,exact_rate,max_abs_error,signed_bias,mean_relative_error,mean_relative_error_fraction,mean_relative_error_percent,max_relative_error,max_relative_error_percent,relative_error_inputs,zero_root_cases
+tt198,0..31,32,0.46875,0.46875,0.06696428571428571,7,15/32,15/224,17,0.53125,1,-0.28125,0.16881720430107527,157/930,16.881720430107528,1.0,100.0,31,"[{""A"":0,""absolute_error"":0}]"
+sajad_n6_figures4to6_functional_reimplementation,0..31,32,0.59375,0.59375,0.08482142857142858,7,19/32,19/224,13,0.40625,1,-0.03125,0.25483870967741934,79/310,25.483870967741936,1.0,100.0,31,"[{""A"":0,""absolute_error"":0}]"
+tt198,0..63,64,0.5,0.5,0.07142857142857142,7,1/2,1/14,32,0.5,1,0.0,0.13015873015873017,41/315,13.015873015873016,1.0,100.0,63,"[{""A"":0,""absolute_error"":0}]"

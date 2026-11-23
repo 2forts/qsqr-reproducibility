@@ -1,0 +1,22 @@
+{
+  "input_zip_sha256": "65fbd992a7719547441b830588825b82ce2205d9a1427373f43d5bd5d7581548",
+  "records": 448,
+  "inputs_by_design": {
+    "tt198": 64,
+    "boolean_exact_q0": 64,
+    "exact_fprm_6": 64,
+    "sajad_approx_6_parallel_7t": 32
+  },
+  "shots_per_case": 4096,
+  "shots_total": 1835008,
+  "simulator_seeds": [
+    42,
+    2026
+  ],
+  "transpiler_seed": 42,
+  "transpiler_level": 1,
+  "missing_cases": [],
+  "metric_or_structure_errors": [],
+  "fingerprint": "3d0e84bb00f0ef9223eff5db12952216f853eba144076444057d6661ada48143",
+  "scope": "Original first 448 cases complete; the entire 1152-case optional sweep is not complete."
+}

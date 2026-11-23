@@ -1,0 +1,4 @@
+model,label,evaluation_domain,number_of_radicands,reference_mean_fraction,reference_mean,arithmetic_mean_fraction,arithmetic_mean,signed_arithmetic_mean_error_fraction,absolute_arithmetic_mean_error,flag_probability_fraction,flag_probability_simulated,mean_from_simulated_probability,simulation_roundoff
+tt198,TT198,uniform A=0..63,64,77/16,4.8125,77/16,4.8125,0,0.0,77/128,0.6015624999999991,4.812499999999993,7.105427357601002e-15
+exact_fprm_6,Exact FPRM,uniform A=0..63,64,77/16,4.8125,77/16,4.8125,0,0.0,77/128,0.6015624999999991,4.812499999999993,7.105427357601002e-15
+sajad_approx_8_parallel_7t,Sajadimanesh reimplementation (n=8),uniform A=0..63,64,77/16,4.8125,5,5.0,3/16,0.1875,5/8,0.624999999999999,4.999999999999992,7.993605777301127e-15

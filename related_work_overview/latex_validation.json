@@ -1,0 +1,9 @@
+{
+  "minimal_document_class": "article",
+  "passes": 2,
+  "mode": "pdftex draft mode: syntax and layout checks",
+  "errors": 0,
+  "overfull_boxes": 0,
+  "undefined_references_after_second_pass": false,
+  "full_springer_manuscript_compiled": false
+}

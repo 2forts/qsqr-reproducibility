@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\color{blue}
+\captionsetup{labelfont={bf,color=blue}}
+\caption{\textcolor{blue}{Coherent mean encoding for uniformly distributed six-bit inputs $A=0,\ldots,63$. The exact target is $77/16=4.8125$. Resources refer to the complete state-preparation block, including compute--flag--uncompute, under the common level-0 compilation settings, before routing. FPRM retains the ten-wire benchmark interface. The prior model uses its nominal eight-bit instance with the two highest input bits fixed to zero.}}
+\label{tab:m7_mean_encoding}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Implementation & Mean & \shortstack{Absolute\\arithmetic bias} & \shortstack{Block\\qubits} & \shortstack{Block\\CNOT} & \shortstack{Block\\depth} \\
+\midrule
+TT198 & 4.8125 & 0.0000 & 14 & 220 & 405 \\
+Exact FPRM & 4.8125 & 0.0000 & 14 & 288 & 713 \\
+\shortstack[l]{Sajadimanesh et al.\\reimplementation, $n=8$} & 5.0000 & 0.1875 & 25 & 468 & 600 \\
+\bottomrule
+\end{tabular}
+\end{table}

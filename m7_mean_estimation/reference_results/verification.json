@@ -1,0 +1,150 @@
+{
+  "models": {
+    "exact_fprm_6": {
+      "circuit_exports": {
+        "qpy_files_round_trip_checked": 5,
+        "status": "PASS"
+      },
+      "core_source_metadata": {
+        "kind": "automatic_exact_boolean",
+        "remainder": false,
+        "synthesis": "fprm",
+        "unitary": true
+      },
+      "independent_native_validation": {
+        "complex_superposition_max_difference": 6.001533535871462e-15,
+        "complex_superposition_seed": 2026,
+        "dense_physical_simulation": true,
+        "iterations": [
+          {
+            "iteration": 0,
+            "max_vector_difference": 3.6559098678192144e-15,
+            "nonzero_workspace_probability": 1.0944413258020157e-29
+          },
+          {
+            "iteration": 1,
+            "max_vector_difference": 5.2394404264073576e-15,
+            "nonzero_workspace_probability": 1.480666240096606e-29
+          },
+          {
+            "iteration": 2,
+            "max_vector_difference": 4.8519257391310144e-15,
+            "nonzero_workspace_probability": 1.8955662529227258e-29
+          }
+        ],
+        "physical_qubits": 14,
+        "source_grover_vector_difference": 6.943889843726147e-15,
+        "status": "PASS"
+      },
+      "isometry": {
+        "all_outputs_fit_three_bits_on_common_domain": true,
+        "basis_states_checked": 1024,
+        "coherence_certificate": "Every source gate is a standard phase-free permutation. The complete 1024-state map therefore extends linearly to arbitrary active superpositions, including inputs entangled with an external reference.",
+        "physical_qubits": 14,
+        "prior_high_input_bits_fixed_to_zero": 0,
+        "source_phase_free": true,
+        "status": "PASS",
+        "workspace_restored_for_every_active_basis_state": true
+      }
+    },
+    "sajad_approx_8_parallel_7t": {
+      "circuit_exports": {
+        "qpy_files_round_trip_checked": 5,
+        "status": "PASS"
+      },
+      "core_source_metadata": {
+        "allocation": "parallel",
+        "and_convention": "7t",
+        "arithmetic": "ancilla-free controlled increments",
+        "first_cas": "temporary-AND ripple",
+        "gate_level_reproduction": false,
+        "kind": "published_architecture_reimplementation",
+        "mcx_clean_ancilla": 15,
+        "remainder": true,
+        "remainder_bits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "semantic_reference": null,
+        "source": "10.1109/ACCESS.2024.3455997, Fig.4--6",
+        "unitary": true,
+        "unused_carry_out_retained": false
+      },
+      "independent_native_validation": {
+        "dense_physical_simulation": false,
+        "reason": "All 1024 active states and their clean workspace map are certified; no dense 25-qubit state is allocated.",
+        "status": "PASS_BY_EXHAUSTIVE_PHASE_FREE_ISOMETRY"
+      },
+      "isometry": {
+        "all_outputs_fit_three_bits_on_common_domain": true,
+        "basis_states_checked": 1024,
+        "coherence_certificate": "Every source gate is a standard phase-free permutation. The complete 1024-state map therefore extends linearly to arbitrary active superpositions, including inputs entangled with an external reference.",
+        "physical_qubits": 25,
+        "prior_high_input_bits_fixed_to_zero": 2,
+        "source_phase_free": true,
+        "status": "PASS",
+        "workspace_restored_for_every_active_basis_state": true
+      }
+    },
+    "tt198": {
+      "circuit_exports": {
+        "qpy_files_round_trip_checked": 5,
+        "status": "PASS"
+      },
+      "core_source_metadata": {
+        "and_convention": "7t",
+        "author_original_file": false,
+        "kind": "manuscript_boolean_reconstruction",
+        "lsb": 198,
+        "mcx_clean_ancilla": 9,
+        "remainder": false,
+        "schedule": "manuscript-compatible125",
+        "semantic_reference": null,
+        "unitary": true
+      },
+      "independent_native_validation": {
+        "complex_superposition_max_difference": 3.689940740499687e-15,
+        "complex_superposition_seed": 2026,
+        "dense_physical_simulation": true,
+        "iterations": [
+          {
+            "iteration": 0,
+            "max_vector_difference": 2.299916246411628e-15,
+            "nonzero_workspace_probability": 3.69556375582818e-30
+          },
+          {
+            "iteration": 1,
+            "max_vector_difference": 3.3416736164383623e-15,
+            "nonzero_workspace_probability": 6.011451119636594e-30
+          },
+          {
+            "iteration": 2,
+            "max_vector_difference": 3.0031966493848165e-15,
+            "nonzero_workspace_probability": 8.291698208362552e-30
+          }
+        ],
+        "physical_qubits": 14,
+        "source_grover_vector_difference": 4.163598531228737e-15,
+        "status": "PASS"
+      },
+      "isometry": {
+        "all_outputs_fit_three_bits_on_common_domain": true,
+        "basis_states_checked": 1024,
+        "coherence_certificate": "Every source gate is a standard phase-free permutation. The complete 1024-state map therefore extends linearly to arbitrary active superpositions, including inputs entangled with an external reference.",
+        "physical_qubits": 14,
+        "prior_high_input_bits_fixed_to_zero": 0,
+        "source_phase_free": true,
+        "status": "PASS",
+        "workspace_restored_for_every_active_basis_state": true
+      }
+    }
+  },
+  "status": "PASS",
+  "total_clean_basis_states_checked": 3072
+}

@@ -1,0 +1,13 @@
+model,shots,estimator,expected_estimate,signed_arithmetic_bias,sampling_variance,sampling_standard_error,MSE_to_exact_mean_fraction,expected_MSE_to_exact_mean,RMSE_to_exact_mean,evaluation
+tt198,64,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.23968505859375,0.4895764073091656,3927/16384,0.23968505859375,0.4895764073091656,analytical ideal-measurement moments; no Monte Carlo or device noise
+tt198,256,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.0599212646484375,0.2447882036545828,3927/65536,0.0599212646484375,0.2447882036545828,analytical ideal-measurement moments; no Monte Carlo or device noise
+tt198,1024,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.014980316162109375,0.1223941018272914,3927/262144,0.014980316162109375,0.1223941018272914,analytical ideal-measurement moments; no Monte Carlo or device noise
+tt198,4096,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.0037450790405273438,0.0611970509136457,3927/1048576,0.0037450790405273438,0.0611970509136457,analytical ideal-measurement moments; no Monte Carlo or device noise
+exact_fprm_6,64,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.23968505859375,0.4895764073091656,3927/16384,0.23968505859375,0.4895764073091656,analytical ideal-measurement moments; no Monte Carlo or device noise
+exact_fprm_6,256,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.0599212646484375,0.2447882036545828,3927/65536,0.0599212646484375,0.2447882036545828,analytical ideal-measurement moments; no Monte Carlo or device noise
+exact_fprm_6,1024,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.014980316162109375,0.1223941018272914,3927/262144,0.014980316162109375,0.1223941018272914,analytical ideal-measurement moments; no Monte Carlo or device noise
+exact_fprm_6,4096,"8*K/N; K~Binomial(N,mean/8)",4.8125,0.0,0.0037450790405273438,0.0611970509136457,3927/1048576,0.0037450790405273438,0.0611970509136457,analytical ideal-measurement moments; no Monte Carlo or device noise
+sajad_approx_8_parallel_7t,64,"8*K/N; K~Binomial(N,mean/8)",5.0,0.1875,0.234375,0.4841229182759271,69/256,0.26953125,0.5191639914323797,analytical ideal-measurement moments; no Monte Carlo or device noise
+sajad_approx_8_parallel_7t,256,"8*K/N; K~Binomial(N,mean/8)",5.0,0.1875,0.05859375,0.24206145913796356,3/32,0.09375,0.30618621784789724,analytical ideal-measurement moments; no Monte Carlo or device noise
+sajad_approx_8_parallel_7t,1024,"8*K/N; K~Binomial(N,mean/8)",5.0,0.1875,0.0146484375,0.12103072956898178,51/1024,0.0498046875,0.22316963839196408,analytical ideal-measurement moments; no Monte Carlo or device noise
+sajad_approx_8_parallel_7t,4096,"8*K/N; K~Binomial(N,mean/8)",5.0,0.1875,0.003662109375,0.06051536478449089,159/4096,0.038818359375,0.19702375332685143,analytical ideal-measurement moments; no Monte Carlo or device noise

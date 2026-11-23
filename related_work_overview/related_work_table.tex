@@ -1,0 +1,32 @@
+% >>> INICIO DE LO NUEVO [R2-RelatedWork]
+\textcolor{blue}{Table~\ref{tab:related_qsqr_overview} summarizes selected integer-square-root circuits by reported qubit requirements, $T$-count, approximation, and validation.}
+
+\begin{table}[htbp]
+\centering
+\color{blue}
+\captionsetup{labelfont={bf,color=blue}}
+\caption{\textcolor{blue}{Overview of selected integer-square-root circuits. Here $n$ denotes the input-register width. Resources retain each source's counting conventions. TT198 refers to the original unitary six-bit realization.}}
+\label{tab:related_qsqr_overview}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.21\textwidth}p{0.13\textwidth}p{0.21\textwidth}p{0.12\textwidth}p{0.24\textwidth}@{}}
+\toprule
+Design & Reported width & $T$-count & Approx. & Reported validation \\
+\midrule
+Mu\~noz-Coreas--\newline Thapliyal~\cite{munoz2018t} & $2n+1$ & $\frac{7}{2}n^2+21n-28$ & None & Formal verification \\
+Sajadimanesh et al.\newline Exact~\cite{sajadimanesh2024inexact} & $\frac{3n}{2}+3$\textsuperscript{a} & $\frac{n^2}{2}+9n+4$ & None & 4-bit IBM Montreal/Brisbane tests \\
+Sajadimanesh et al.\newline Approximate~\cite{sajadimanesh2024inexact} & $\frac{3n}{2}+3$\textsuperscript{a} & $2n+24$ & Omitted carries & Applications; 4-bit IBM Montreal/Brisbane tests \\
+Heavey~\cite{heavey2025improved} & $3n$\textsuperscript{b} & $\frac{7}{4}n^2+\frac{35}{2}n+14$ & None & Analytical resource estimates \\
+Kupryianau--\newline Niemiec (Qrisp)~\cite{kupryianau2026qrisp} & $2n+1$ & $\frac{7}{2}n^2+21n-28$ & None & Simulation; IBM Marrakesh tests \\
+TT198 (this work) & $10$ ($n=6$) & $84$ & Output LSB & Exhaustive checks; backend-noise simulation \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\raggedright
+\scriptsize
+\textsuperscript{a}Architecture-register count; temporary logical-AND ancillas are excluded in the publication. Peak-width allocations are discussed in Section~\ref{subsec:sajadimanesh_comparison}.
+\par
+\textsuperscript{b}Quoted from Heavey's Table~2 and Section~4.1; the summary in Fig.~11 instead lists $3n+1$.
+\end{table}
+% <<< FIN DE LO NUEVO [R2-RelatedWork]

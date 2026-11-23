@@ -1,0 +1,147 @@
+{
+  "validated_cases": 448,
+  "issues": [],
+  "native_noiseless_checks": [
+    {
+      "design": "tt198",
+      "A": 0,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "tt198",
+      "A": 2,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "tt198",
+      "A": 31,
+      "expected": 4,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "boolean_exact_q0",
+      "A": 0,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "boolean_exact_q0",
+      "A": 2,
+      "expected": 1,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "boolean_exact_q0",
+      "A": 31,
+      "expected": 5,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "exact_fprm_6",
+      "A": 0,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "exact_fprm_6",
+      "A": 2,
+      "expected": 1,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "exact_fprm_6",
+      "A": 31,
+      "expected": 5,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "sajad_approx_6_parallel_7t",
+      "A": 0,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "sajad_approx_6_parallel_7t",
+      "A": 2,
+      "expected": 0,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    },
+    {
+      "design": "sajad_approx_6_parallel_7t",
+      "A": 31,
+      "expected": 4,
+      "noiseless_native_success": true,
+      "native_resources_match_cache": true,
+      "compact_physical_matches_cache_same_input": true
+    }
+  ],
+  "fingerprint": "3d0e84bb00f0ef9223eff5db12952216f853eba144076444057d6661ada48143",
+  "source_files_checked": {
+    "configs/full.json": true,
+    "configs/quick.json": true,
+    "data/backends/LICENSE-APACHE-2.0.txt": true,
+    "data/backends/brisbane/conf_brisbane.json": true,
+    "data/backends/brisbane/props_brisbane.json": true,
+    "data/backends/brisbane/provenance.json": true,
+    "data/backends/sherbrooke/conf_sherbrooke.json": true,
+    "data/backends/sherbrooke/props_sherbrooke.json": true,
+    "data/backends/sherbrooke/provenance.json": true,
+    "data/backends/torino/conf_torino.json": true,
+    "data/backends/torino/props_torino.json": true,
+    "data/backends/torino/provenance.json": true,
+    "data/circuits/06_qsqr_tt198_decomposed.qasm": true,
+    "data/circuits/06_qsqr_tt198_full_modular.qasm": true,
+    "data/circuits/interface.json": true,
+    "data/circuits/new_mux9_tt198.qasm": true,
+    "pyproject.toml": true,
+    "scripts/build_manuscript_circuit.py": true,
+    "scripts/capture_hardware.py": true,
+    "scripts/literature_search.py": true,
+    "scripts/make_tables.py": true,
+    "scripts/merge_results.py": true,
+    "src/qsqr/__init__.py": true,
+    "src/qsqr/artifacts.py": true,
+    "src/qsqr/boolean.py": true,
+    "src/qsqr/circuits.py": true,
+    "src/qsqr/cli.py": true,
+    "src/qsqr/completion.py": true,
+    "src/qsqr/composition.py": true,
+    "src/qsqr/conventions.py": true,
+    "src/qsqr/external.py": true,
+    "src/qsqr/literature.py": true,
+    "src/qsqr/metrics.py": true,
+    "src/qsqr/noise.py": true,
+    "src/qsqr/plots.py": true,
+    "src/qsqr/reconstruction.py": true,
+    "src/qsqr/resources.py": true,
+    "src/qsqr/runtime.py": true,
+    "src/qsqr/studies.py": true,
+    "src/qsqr/topology.py": true,
+    "uv.lock": true
+  },
+  "source_files_checked_count": 41
+}
